@@ -1,0 +1,13 @@
+@tailwind 
+base;@tailwind 
+components;@tailwind utilities;
+body{@apply bg-mist text-ink font-body antialiased}
+h1,h2,h3{@apply font-display tracking-tight}
+@layer components{
+.btn{@apply inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal active:scale-95}
+.btn-primary{@apply btn bg-teal text-white hover:bg-teal-dark}
+.btn-ghost{@apply btn border-2 border-ink/20 hover:border-teal hover:text-teal}
+.wrap{@apply mx-auto max-w-6xl px-5}
+.section{@apply py-16 md:py-24}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
